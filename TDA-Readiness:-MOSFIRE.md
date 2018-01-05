@@ -1,0 +1,2 @@
+# MOSIRE TDA Readiness Notes
+

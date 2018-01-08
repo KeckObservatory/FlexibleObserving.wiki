@@ -18,6 +18,10 @@ For imaging or long slit observations, observers can use the MOSFIRE GUI to sele
 
 For long2pos or long3pos, observers will use the scripts prepared for those observations.  If observers are already familiar with MOSFIRE observations, this should be easy.
 
+## Calibrations
+
+Calibrations for MOSFIRE are quite forgiving, so the observers can obtain their flats and arcs several days later or from the archive if a standard slit is used.
+
 # TDA Issues for Observatory Operations
 
 If MOSFIRE is to be ready to use at any time, we will need to perform the MOSFIRE pre-run checkout when it first goes on the telescope.  This requires about half an hour of SA time.

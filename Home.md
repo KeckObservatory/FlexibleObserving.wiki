@@ -1,4 +1,4 @@
-# Flexiblee Observing
+# Flexible Observing
 ## Database schema for redesign
 ## Database select use cases
 

@@ -1,7 +1,7 @@
 AO TDA readiness issues fall heavily on the observatory side. 
 
 # TDA Issues for Observers
-Observers need to notify the observatory the plans for their TDA programs as soon as possible, because we need lead time to prepare the AO system and LGS operations, such as obtaining approvals from Space Command for LGS targets.
+Observers need to notify the observatory as soon as possible for their TDA programs, because we need lead time to prepare the AO system and LGS operations, such as obtaining approvals from Space Command for LGS targets.
 
 # TDA Issues for Observatory Operations
 ## NGS Mode

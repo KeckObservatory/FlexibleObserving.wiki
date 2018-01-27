@@ -15,3 +15,5 @@ By downloading the echelle format simulator from the NIRSPEC instrument web page
 Calibrations for NIRSPEC are all done internally, so they can be taken even when another instrument is observing on sky.
 
 # TDA Issues for Observing Operations
+
+NIRSPEC's operational temperature is maintained by closed cycle refridgeration (CCRs).  Therefore, NIRSPEC is ready for observations on sky once it is placed into the telescope beam.

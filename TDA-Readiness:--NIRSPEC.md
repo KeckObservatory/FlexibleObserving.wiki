@@ -8,4 +8,4 @@ NIRSPEC will be available for Observers to use on short notice for Time Domain A
 4. Echelle Grating Angle
 5. Cross-disperser Grating Angle
 
-By downloading the echelle format simulator from the NIRSPEC instrument web page, observers can specify their desired instrument configuration, view it on the echelleogram display, and save it to a configuration file.
+By downloading the echelle format simulator from the NIRSPEC instrument web page, observers can specify their desired instrument configuration, view it on the echellogram display, and save it to a configuration file.  Restoring a given configuration to NIRSPEC is straightforward.
